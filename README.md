@@ -4,8 +4,6 @@ DataWatch is a plain-spoken data-plan coach for Tyler Bennett, a full-time gig d
 
 **[Open the working agent](https://datawatch-coach.lovable.app)**
 
-**[Open the submission PDF](./DataWatch_Submission.pdf)**
-
 ## What it does
 
 - Accepts typed cellular-use numbers or a screenshot of **Settings › Cellular**.
